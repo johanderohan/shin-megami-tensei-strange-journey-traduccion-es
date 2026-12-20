@@ -10,7 +10,7 @@ El parche es un **XDELTA** que se aplica a tu propia copia del juego: aquí no s
 
 ## Estado
 
-Versión **1.0**: guion completo, interfaz de texto y gráficos de interfaz.
+Versión **1.1** · guion completo, interfaz de texto y gráficos de interfaz.
 
 | Parte | Alcance |
 |---|---|
@@ -33,9 +33,9 @@ La traducción y la revisión se han hecho con asistencia de modelos de IA; no s
 
 ## Descarga
 
-En **[Releases](../../releases)**: `Shin.Megami.Tensei.Strange.Journey.ES.v1.0.xdelta`
+En **[Releases](../../releases)**: `Shin.Megami.Tensei.Strange.Journey.ES.v1.1.xdelta`
 
-- SHA-256 del parche: `4a97cfaea047a2ca2ec54c24e1e63ce2301edbebd6ba183c8e912ed80046158c`
+- SHA-256 del parche: `ef1dc1de7d1b4c9a36eb79b9e0b58dc1d9367418eac320c8277567219c0c502a`
 
 ## Versión necesaria
 
@@ -62,14 +62,22 @@ El parche exige **esta ROM exacta**. No es compatible con la edición japonesa n
 2. Aplica el parche con [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases) (Windows, macOS y Linux, con ventanas) o con xdelta3:
 
    ```bash
-   xdelta3 -d -s "Shin Megami Tensei - Strange Journey (USA).nds" Shin.Megami.Tensei.Strange.Journey.ES.v1.0.xdelta "Shin Megami Tensei - Strange Journey (ES).nds"
+   xdelta3 -d -s "Shin Megami Tensei - Strange Journey (USA).nds" Shin.Megami.Tensei.Strange.Journey.ES.v1.1.xdelta "Shin Megami Tensei - Strange Journey (ES).nds"
    ```
 
-3. La ROM resultante ocupa **134.217.728 bytes**, MD5 `708038c4c680741b471128208e2f45c6` y SHA-256 `89dd0caf95e1e96d4a954c53a9052d3efa230bd9d95bdf140f3974ba56fbdb0c`.
+3. La ROM resultante ocupa **134.217.728 bytes**, MD5 `9cb12730b489243d6e3a34f311693fe1` y SHA-256 `e1e7fb75e3d14c05719e3b0d85ccac169336100ecc395f9978e3252cc6f5fea2`.
 
-Las partidas guardadas de la versión inglesa sirven. No cargues estados rápidos (*savestates*) creados con otra versión del juego o del parche.
+Antes de actualizar, guarda una copia de tu partida fuera de la tarjeta. Aplica la versión 1.1 a la ROM USA original, conserva el nombre que usabas para que el cargador encuentre la partida y comprueba la carga antes de sobrescribir nada. El parche no recupera datos dañados. Las partidas guardadas de la versión inglesa sirven. No cargues estados rápidos (*savestates*) creados con otra versión del juego o del parche.
 
 ## Cambios
+
+### v1.1 — 2026-12-21
+
+- La traducción vuelve a identificarse como la edición USA original (BMTE-F398) en nds-bootstrap 2.17.0. Este cambio busca resolver los errores de guardado comunicados en DS y DSi. Falta confirmarlo en consola y en R4.
+- Se han redistribuido los diálogos de los demonios al subir de nivel y acortado respuestas largas en las conversaciones y el test de personalidad.
+
+
+En DeSmuME se ha cargado una partida de la 1.0, se ha guardado en la segunda ranura y se ha vuelto a la Sala de mando tras cerrar el emulador y abrirlo de nuevo.
 
 ### v1.0 — 2026-10-19
 
