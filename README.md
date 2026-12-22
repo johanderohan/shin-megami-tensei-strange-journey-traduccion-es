@@ -10,7 +10,7 @@ El parche es un **XDELTA** que se aplica a tu propia copia del juego: aquí no s
 
 ## Estado
 
-Versión **1.1** · guion completo, interfaz de texto y gráficos de interfaz.
+Versión **1.2** · guion completo, interfaz de texto y gráficos de interfaz.
 
 | Parte | Alcance |
 |---|---|
@@ -26,14 +26,14 @@ La terminología es la de nuestra traducción de *[Strange Journey Redux](https:
 - Traducción por lotes con biblia y glosario comunes, revisión editorial independiente de todos los lotes nuevos y pasadas de unificación.
 - **Prueba jugable en emulador (DeSmuME):** tres rondas desde partida nueva (unas 6 horas de juego en total, con revisión de más de 7.000 capturas): apertura, nombre del protagonista, Red Sprite, test de personalidad, menús de la Demonica, registro de misiones, primera planta del Sector Antlia con combates, análisis, negociación y reclutamiento de demonios, Game Over y **guardado y carga reales**. Sin cuelgues. La memoria del juego se ha medido con los ficheros traducidos (sobra espacio).
 - **Pendiente:** no se han jugado la fusión de demonios, los jefes ni los sectores posteriores a Antlia; falta una partida completa hasta los finales y la prueba en consola física o flashcart.
-- Siguen en inglés: el aviso legal del arranque, los textos grabados en el vídeo de apertura, los créditos finales, algunas insignias pequeñas que no caben traducidas («NEW», «TIME», «GUN», «MAIN») y el rótulo «UNKNOWN» del panel del enemigo. Los mensajes internos de desarrollo que el juego no muestra se han dejado como estaban.
+- Siguen en inglés: los rótulos originales del vídeo de apertura (ahora subtitulados), los créditos finales, algunas insignias pequeñas que no caben traducidas («NEW», «TIME», «GUN», «MAIN») y el rótulo «UNKNOWN» del panel del enemigo. Los mensajes internos de desarrollo que el juego no muestra se han dejado como estaban.
 - **Si usas DeSmuME** y ves letras con trozos borrados, es un fallo de la caché de texturas del emulador que también afecta al juego original en inglés: activa la opción *Texture hack* (en RetroArch, `desmume_gfx_txthack`). Con esa opción el texto se ve completo.
 
 La traducción y la revisión se han hecho con asistencia de modelos de IA; no se atribuye una revisión humana independiente.
 
 ## Descarga
 
-En **[Releases](../../releases)**: `Shin.Megami.Tensei.Strange.Journey.ES.v1.1.xdelta`
+En **[Releases](../../releases)**: `Shin.Megami.Tensei.Strange.Journey.ES.v1.2.xdelta`
 
 - SHA-256 del parche: `ef1dc1de7d1b4c9a36eb79b9e0b58dc1d9367418eac320c8277567219c0c502a`
 
@@ -62,14 +62,20 @@ El parche exige **esta ROM exacta**. No es compatible con la edición japonesa n
 2. Aplica el parche con [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases) (Windows, macOS y Linux, con ventanas) o con xdelta3:
 
    ```bash
-   xdelta3 -d -s "Shin Megami Tensei - Strange Journey (USA).nds" Shin.Megami.Tensei.Strange.Journey.ES.v1.1.xdelta "Shin Megami Tensei - Strange Journey (ES).nds"
+   xdelta3 -d -s "Shin Megami Tensei - Strange Journey (USA).nds" Shin.Megami.Tensei.Strange.Journey.ES.v1.2.xdelta "Shin Megami Tensei - Strange Journey (ES).nds"
    ```
 
-3. La ROM resultante ocupa **134.217.728 bytes**, MD5 `9cb12730b489243d6e3a34f311693fe1` y SHA-256 `e1e7fb75e3d14c05719e3b0d85ccac169336100ecc395f9978e3252cc6f5fea2`.
+3. La ROM resultante ocupa **134.217.728 bytes**, MD5 `a9d44e8074dc7329101906597789c869` y SHA-256 `ffb251e9213c5c3055ad2f28bf10fcc1cfbb288e3028ac7cf32e4c42c596e0ea`.
 
-Antes de actualizar, guarda una copia de tu partida fuera de la tarjeta. Aplica la versión 1.1 a la ROM USA original, conserva el nombre que usabas para que el cargador encuentre la partida y comprueba la carga antes de sobrescribir nada. El parche no recupera datos dañados. Las partidas guardadas de la versión inglesa sirven. No cargues estados rápidos (*savestates*) creados con otra versión del juego o del parche.
+Antes de actualizar, guarda una copia de tu partida fuera de la tarjeta. Aplica la versión 1.2 a la ROM USA original, conserva el nombre que usabas para que el cargador encuentre la partida y comprueba la carga antes de sobrescribir nada. El parche no recupera datos dañados. Las partidas guardadas de la versión inglesa sirven. No cargues estados rápidos (*savestates*) creados con otra versión del juego o del parche.
 
 ## Cambios
+
+### v1.2 — 2026-12-22
+
+Se ha traducido el aviso legal y se han añadido diez subtítulos en castellano a la cinemática de apertura. Los rótulos en inglés forman parte del vídeo original y siguen visibles. La traducción aparece justo debajo, en la franja negra.
+
+En DeSmuME se ha comprobado la apertura completa, el salto con START y la carga de una partida de la 1.1. También se ha guardado y vuelto a cargar tras reiniciar. Falta confirmar el funcionamiento en consola física y flashcart.
 
 ### v1.1 — 2026-12-21
 
